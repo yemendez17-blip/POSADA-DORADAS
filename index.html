@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quinta & Posada El Mirador | Eventos Inolvidables y Hospedaje</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts: Playfair Display (Títulos) & Plus Jakarta Sans (Cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================================================
+           VARIABLES DE DISEÑO Y PALETA DE COLORES (Minimalismo Cálido & Exclusivo)
+           ========================================================================== */
+        :root {
+            --primary-color: #1E3A2F;       /* Verde Bosque / Salvia Profundo: Naturaleza y elegancia */
+            --primary-light: #2C5243;
+            --accent-color: #C27849;        /* Terracota / Cobre Cálido: Armoniza con ladrillo y madera */
+            --accent-hover: #A86236;
+            --gold-soft: #D4A373;           /* Dorado suave para detalles premium */
+            --bg-cream: #FAF9F6;            /* Marfil cálido minimalista */
+            --bg-sand: #F2EFE9;             /* Arena suave para contraste de secciones */
+            --text-dark: #1C2522;           /* Carbón verdoso para lectura descansada */
+            --text-muted: #5C6864;
+            --white: #FFFFFF;
+            --whatsapp-green: #25D366;
+            --radius-lg: 16px;
+            --radius-md: 12px;
+            --shadow-soft: 0 12px 35px rgba(30, 58, 47, 0.08);
+            --shadow-hover: 0 18px 45px rgba(30, 58, 47, 0.14);
+        }
+
+        /* ==========================================================================
+           TIPOGRAFÍA Y ESTILOS GENERALES
+           ========================================================================== */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-cream);
+            overflow-x: hidden;
+            line-height: 1.65;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        .section-padding {
+            padding: 90px 0;
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+        }
+
+        .badge-tag {
+            display: inline-block;
+            background-color: rgba(194, 120, 73, 0.12);
+            color: var(--accent-color);
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 16px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+        }
+
+        /* Botones Personalizados */
+        .btn-accent {
+            background-color: var(--accent-color);
+            color: var(--white);
+            border: none;
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(194, 120, 73, 0.25);
+        }
+
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(194, 120, 73, 0.35);
+        }
+
+        .btn-primary-custom {
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary-custom:hover {
+            background-color: var(--primary-light);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light-custom {
+            border: 1.5px solid rgba(255, 255, 255, 0.85);
+            color: var(--white);
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            backdrop-filter: blur(4px);
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline-light-custom:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+        }
+
+        /* ==========================================================================
+           NAVEGACIÓN Y BARRA DE URGENCIA
+           ========================================================================== */
+        .top-urgency-bar {
+            background-color: var(--primary-color);
+            color: var(--white);
+            font-size: 0.85rem;
+            padding: 8px 0;
+        }
+
+        .navbar {
+            background-color: rgba(250, 249, 246, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(30, 58, 47, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color) !important;
+        }
+
+        .nav-link {
+            color: var(--text-dark) !important;
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin: 0 8px;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+
+        .btn-guest-access {
+            background-color: var(--bg-sand);
+            color: var(--primary-color);
+            border: 1px solid rgba(30, 58, 47, 0.15);
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 50px;
+            transition: all 0.3s;
+        }
+
+        .btn-guest-access:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        /* ==========================================================================
+           1. HERO SECTION
+           ========================================================================== */
+        .hero-section {
+            position: relative;
+            min-height: 88vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(20, 38, 31, 0.82) 0%, rgba(30, 58, 47, 0.62) 100%),
+                        url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1920&q=85') center/cover no-repeat;
+            color: var(--white);
+            padding: 80px 0;
+        }
+
+        .hero-title {
+            font-size: clamp(2.3rem, 4.8vw, 3.8rem);
+            line-height: 1.15;
+            margin-bottom: 22px;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+            font-weight: 300;
+            opacity: 0.92;
+            max-width: 620px;
+            margin-bottom: 34px;
+        }
+
+        .hero-stats-card {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            margin-top: 45px;
+        }
+
+        /* ==========================================================================
+           2. SEGMENTACIÓN (SOCIALES VS CORPORATIVOS)
+           ========================================================================== */
+        .segment-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            height: 100%;
+            border: 1px solid rgba(30, 58, 47, 0.05);
+        }
+
+        .segment-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .segment-img-wrapper {
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .segment-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .segment-card:hover .segment-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .segment-pill {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 0.78rem;
+            padding: 6px 14px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        /* ==========================================================================
+           3. LOS ESPACIOS Y SALONES (FICHA TÉCNICA + GALERÍA)
+           ========================================================================== */
+        .bg-sand {
+            background-color: var(--bg-sand);
+        }
+
+        .spec-box {
+            background: var(--white);
+            border-radius: var(--radius-md);
+            padding: 18px;
+            text-align: center;
+            border: 1px solid rgba(30, 58, 47, 0.07);
+            height: 100%;
+        }
+
+        .spec-box i {
+            font-size: 1.6rem;
+            color: var(--accent-color);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .gallery-filter-btn {
+            border: 1px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: 50px;
+            padding: 8px 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.25s;
+        }
+
+        .gallery-filter-btn.active, .gallery-filter-btn:hover {
+            background: var(--primary-color);
+            color: var(--white);
+        }
+
+        .gallery-card {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            position: relative;
+            height: 270px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(20, 38, 31, 0.9), transparent);
+            color: var(--white);
+            padding: 25px 18px 14px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* ==========================================================================
+           4. EL SERVICIO DE HOSPEDAJE (DIFERENCIADOR)
+           ========================================================================== */
+        .lodging-feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 22px;
+        }
+
+        .lodging-icon-circle {
+            width: 46px;
+            height: 46px;
+            min-width: 46px;
+            border-radius: 50%;
+            background-color: rgba(30, 58, 47, 0.08);
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .real-photo-showcase {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-hover);
+            position: relative;
+        }
+
+        .real-photo-badge {
+            position: absolute;
+            bottom: 16px;
+            right: 16px;
+            background: rgba(30, 58, 47, 0.9);
+            color: var(--white);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.82rem;
+            backdrop-filter: blur(6px);
+        }
+
+        /* ==========================================================================
+           5. PAQUETES LLAVE EN MANO
+           ========================================================================== */
+        .package-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 36px 30px;
+            border: 1px solid rgba(30, 58, 47, 0.08);
+            box-shadow: var(--shadow-soft);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .package-card.featured {
+            border: 2px solid var(--accent-color);
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 991px) {
+            .package-card.featured {
+                transform: none;
+            }
+        }
+
+        .featured-ribbon {
+            position: absolute;
+            top: -14px;
+            right: 24px;
+            background: var(--accent-color);
+            color: var(--white);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 50px;
+            text-transform: uppercase;
+        }
+
+        .package-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        /* ==========================================================================
+           FORMULARIO INTELIGENTE MULTI-PASO (CONVERSIÓN)
+           ========================================================================== */
+        .quote-container {
+            background: var(--primary-color);
+            color: var(--white);
+            border-radius: 24px;
+            padding: 45px;
+            box-shadow: 0 25px 50px rgba(30, 58, 47, 0.22);
+        }
+
+        @media (max-width: 576px) {
+            .quote-container {
+                padding: 28px 20px;
+            }
+        }
+
+        .step-indicator {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+
+        .step-dot {
+            height: 6px;
+            flex: 1;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .step-dot.active {
+            background: var(--gold-soft);
+        }
+
+        .option-tile {
+            border: 1.5px solid rgba(255, 255, 255, 0.25);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            cursor: pointer;
+            transition: all 0.25s;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .option-tile:hover, .option-tile.selected {
+            border-color: var(--gold-soft);
+            background: rgba(212, 163, 115, 0.2);
+        }
+
+        /* ==========================================================================
+           LEAD MAGNET & TESTIMONIOS
+           ========================================================================== */
+        .lead-magnet-box {
+            background: linear-gradient(135deg, #F2EFE9 0%, #E8E2D5 100%);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            border: 1px solid rgba(194, 120, 73, 0.25);
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            box-shadow: var(--shadow-soft);
+            height: 100%;
+        }
+
+        /* ==========================================================================
+           GLOBO CHAT FLOTANTE WHATSAPP (+584247219308)
+           ========================================================================== */
+        .whatsapp-widget {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1050;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .whatsapp-chat-box {
+            width: 330px;
+            background: var(--white);
+            border-radius: 18px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+            overflow: hidden;
+            margin-bottom: 14px;
+            display: none;
+            animation: slideUp 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .whatsapp-header {
+            background: #075E54;
+            color: var(--white);
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .whatsapp-body {
+            padding: 18px;
+            background-color: #ECE5DD;
+            background-image: radial-gradient(#d4cdc3 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+
+        .whatsapp-bubble-msg {
+            background: var(--white);
+            padding: 12px 14px;
+            border-radius: 0 14px 14px 14px;
+            font-size: 0.88rem;
+            color: #222;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+            margin-bottom: 12px;
+        }
+
+        .whatsapp-float-btn {
+            width: 62px;
+            height: 62px;
+            border-radius: 50%;
+            background-color: var(--whatsapp-green);
+            color: var(--white);
+            border: none;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+
+        .whatsapp-float-btn:hover {
+            transform: scale(1.08);
+        }
+
+        .whatsapp-online-dot {
+            position: absolute;
+            top: 4px;
+            right: 4px;
+            width: 14px;
+            height: 14px;
+            background: #1E3A2F;
+            border: 2px solid var(--white);
+            border-radius: 50%;
+        }
+
+        /* ==========================================================================
+           ACORDEÓN FAQ
+           ========================================================================== */
+        .accordion-item {
+            border: none;
+            border-bottom: 1px solid rgba(30, 58, 47, 0.1);
+            background: transparent;
+        }
+
+        .accordion-button {
+            background: transparent !important;
+            color: var(--primary-color) !important;
+            font-weight: 600;
+            font-size: 1.05rem;
+            padding: 20px 0;
+            box-shadow: none !important;
+        }
+
+        .accordion-body {
+            padding: 0 0 20px 0;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR DE ESCASEZ REAL Y CONTACTO DIRECTO -->
+    <div class="top-urgency-bar">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center text-center text-md-start">
+            <div>
+                <i class="bi bi-calendar-check me-1 text-warning"></i>
+                <strong>Agenda 2026 / 2027 abierta:</strong> Últimos sábados disponibles para temporada alta.
+            </div>
+            <div class="d-none d-md-flex align-items-center gap-3">
+                <a href="tel:+584247219308" class="text-white text-decoration-none">
+                    <i class="bi bi-telephone-fill me-1"></i> +58 424-7219308
+                </a>
+                <span>|</span>
+                <span class="text-warning"><i class="bi bi-gift me-1"></i> Degustación cortesía al agendar visita</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVEGACIÓN PRINCIPAL CON FLUJO SEPARADO PARA INVITADOS -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <i class="bi bi-tree-fill" style="color: var(--accent-color);"></i>
+                <span>Quinta & Posada El Mirador</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#espacios">Espacios y Aforo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hospedaje">Hospedaje</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#paquetes">Paquetes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ y Ubicación</a></li>
+                </ul>
+                <div class="d-flex flex-wrap gap-2 align-items-center">
+                    <!-- Flujo Separado #7 de la Guía: Huéspedes de eventos confirmados -->
+                    <button class="btn btn-guest-access" data-bs-toggle="modal" data-bs-target="#guestBookingModal">
+                        <i class="bi bi-key me-1"></i> ¿Asistes a un evento? Reserva habitación
+                    </button>
+                    <a href="#cotizar" class="btn btn-accent btn-sm px-4 py-2">Cotizar Evento</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================================================
+         1. HERO SECTION (Primera impresión: Emoción + Logística + Descanso)
+         ========================================================================== -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <span class="badge bg-white text-dark px-3 py-2 rounded-pill mb-3 fw-semibold">
+                        <i class="bi bi-stars text-warning me-1"></i> Todo en un mismo lugar: Salón + Posada Privada
+                    </span>
+                    <h1 class="hero-title">El escenario perfecto para tus eventos inolvidables, con la comodidad de quedarte a descansar.</h1>
+                    <p class="hero-subtitle">
+                        Celebra tu boda, reunión familiar o retiro corporativo rodeado de naturaleza, arquitectura campestre y piscina privada. Tus invitados celebran sin preocupaciones y descansan a pocos pasos de la fiesta.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#cotizar" class="btn btn-accent btn-lg">
+                            <i class="bi bi-calendar2-heart me-2"></i>Cotizar mi evento
+                        </a>
+                        <a href="#espacios" class="btn btn-outline-light-custom btn-lg">
+                            <i class="bi bi-eye me-2"></i>Ver espacios y capacidades
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indicadores clave rápidos -->
+            <div class="hero-stats-card">
+                <div class="row g-4 text-center text-md-start">
+                    <div class="col-6 col-md-3">
+                        <div class="fs-3 fw-bold font-serif text-warning">Hasta 200</div>
+                        <div class="small opacity-75">Invitados en salón y terraza</div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="fs-3 fw-bold font-serif text-warning">45 Huéspedes</div>
+                        <div class="small opacity-75">Capacidad de hospedaje in-situ</div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="fs-3 fw-bold font-serif text-warning">100% Privado</div>
+                        <div class="small opacity-75">Piscina, área grill y jardines</div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="fs-3 fw-bold font-serif text-warning">Llave en Mano</div>
+                        <div class="small opacity-75">Catering, sonido y coordinación</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+         2. SEGMENTACIÓN POR TIPO DE EVENTO (B2C Social vs B2B Corporativo)
+         ========================================================================== -->
+    <section id="eventos" class="section-padding">
+        <div class="container">
+            <div class="text-center max-w-2xl mx-auto mb-5">
+                <span class="badge-tag">Experiencias a tu medida</span>
+                <h2 class="display-6 mb-3">Un espacio versátil que se adapta a tu propósito</h2>
+                <p class="text-muted mx-auto" style="max-width: 650px;">
+                    Ya sea la magia de una celebración íntima o la productividad de una jornada empresarial, diseñamos cada detalle para garantizar tranquilidad y cero estrés.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Tarjeta Eventos Sociales (B2C) -->
+                <div class="col-lg-6">
+                    <div class="segment-card">
+                        <div class="segment-img-wrapper">
+                            <span class="segment-pill"><i class="bi bi-heart-fill text-danger me-1"></i> Eventos Sociales</span>
+                            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" 
+                                 alt="Boda y celebración social al aire libre"
+                                 onerror="this.src='https://placehold.co/900x500/1E3A2F/FAF9F6?text=Eventos+Sociales+y+Bodas'">
+                        </div>
+                        <div class="p-4 p-md-5">
+                            <h3 class="h3 mb-3">Bodas, XV Años y Reuniones Familiares</h3>
+                            <p class="text-muted mb-4">
+                                Crea recuerdos eternos en un ambiente cálido, exclusivo y lleno de encanto natural. Olvídate de traslados nocturnos: tus seres queridos más cercanos celebran contigo y duermen seguros en nuestras habitaciones.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Ceremonias al aire libre frente a la piscina y áreas verdes</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Corredor techado con iluminación cálida y área de parrilla/banquete</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Suite nupcial o habitación principal incluida en paquetes completos</li>
+                            </ul>
+                            <a href="#cotizar" onclick="selectEventType('Social / Boda')" class="btn btn-primary-custom w-100">
+                                Cotizar Evento Social <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Eventos Corporativos (B2B) -->
+                <div class="col-lg-6">
+                    <div class="segment-card">
+                        <div class="segment-img-wrapper">
+                            <span class="segment-pill"><i class="bi bi-briefcase-fill text-primary me-1"></i> Eventos Corporativos</span>
+                            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" 
+                                 alt="Retiro corporativo y capacitación empresarial"
+                                 onerror="this.src='https://placehold.co/900x500/1E3A2F/FAF9F6?text=Convenciones+y+Retiros+Corporativos'">
+                        </div>
+                        <div class="p-4 p-md-5">
+                            <h3 class="h3 mb-3">Convenciones, Retiros y Team Building</h3>
+                            <p class="text-muted mb-4">
+                                Potencia la productividad y cohesión de tu equipo lejos del ruido de la ciudad. Logística impecable con conectividad estable, alimentación continua y espacios de desconexión real.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Wi-Fi de alta velocidad y respaldo eléctrico garantizado</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Coffee breaks artesanales, almuerzos ejecutivos y cenas de cierre</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Dinámicas de integración al aire libre y hospedaje ejecutivo</li>
+                            </ul>
+                            <a href="#cotizar" onclick="selectEventType('Corporativo / Retiro')" class="btn btn-primary-custom w-100">
+                                Cotizar Evento Corporativo <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. LOS ESPACIOS Y SALONES (FICHA TÉCNICA + GALERÍA INTERACTIVA)
+         ========================================================================== -->
+    <section id="espacios" class="section-padding bg-sand">
+        <div class="container">
+            <div class="row align-items-end mb-5">
+                <div class="col-lg-7">
+                    <span class="badge-tag">Ficha Técnica & Ambientes</span>
+                    <h2 class="display-6 mb-2">Espacios diseñados para fluir con comodidad</h2>
+                    <p class="text-muted mb-0">
+                        Datos claros para tu planificación: áreas techadas, terraza abierta junto a la piscina y jardines perimetrales con total privacidad.
+                    </p>
+                </div>
+                <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+                    <button class="btn btn-outline-dark rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#tour360Modal">
+                        <i class="bi bi-compass me-2"></i>Explorar Recorrido Virtual 360°
+                    </button>
+                </div>
+            </div>
+
+            <!-- Ficha Técnica de Capacidades -->
+            <div class="row g-3 mb-5">
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="spec-box">
+                        <i class="bi bi-rulers"></i>
+                        <div class="fw-bold fs-5">480 m²</div>
+                        <div class="small text-muted">Área social total</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="spec-box">
+                        <i class="bi bi-people"></i>
+                        <div class="fw-bold fs-5">160 Pers.</div>
+                        <div class="small text-muted">Montaje Banquete</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="spec-box">
+                        <i class="bi bi-easel"></i>
+                        <div class="fw-bold fs-5">200 Pers.</div>
+                        <div class="small text-muted">Montaje Auditorio</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="spec-box">
+                        <i class="bi bi-cup-straw"></i>
+                        <div class="fw-bold fs-5">220 Pers.</div>
+                        <div class="small text-muted">Formato Cóctel</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="spec-box">
+                        <i class="bi bi-sun"></i>
+                        <div class="fw-bold fs-5">3.8 m Altura</div>
+                        <div class="small text-muted">Ventilación cruzada</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="spec-box">
+                        <i class="bi bi-car-front"></i>
+                        <div class="fw-bold fs-5">45 Puestos</div>
+                        <div class="small text-muted">Estacionamiento privado</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filtros de Galería Interactiva (Incluyendo fotografías reales del cliente) -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                <button class="gallery-filter-btn active" onclick="filterGallery('all', this)">Todos los ambientes</button>
+                <button class="gallery-filter-btn" onclick="filterGallery('instalaciones', this)">Nuestras Instalaciones (Fotos Reales)</button>
+                <button class="gallery-filter-btn" onclick="filterGallery('montaje', this)">Montajes Decorados</button>
+                <button class="gallery-filter-btn" onclick="filterGallery('hospedaje', this)">Habitaciones & Descanso</button>
+            </div>
+
+            <div class="row g-4" id="galleryGrid">
+                <!-- Fotografía Real Adjunta #1 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="instalaciones">
+                    <div class="gallery-card">
+                        <img src="WhatsApp Image 2026-12-03 at 6.32.59 PM.jpeg" 
+                             alt="Corredor principal, área de parrilla y piscina en Quinta El Mirador"
+                             onerror="this.src='https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80'">
+                        <div class="gallery-caption">
+                            <span class="badge bg-warning text-dark mb-1">Foto Real</span><br>
+                            Corredor social techado, área grill y acceso directo a piscina
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Montaje Decorado de Boda/Cena -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="montaje">
+                    <div class="gallery-card">
+                        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" 
+                             alt="Montaje nocturno con luces cálidas para recepción">
+                        <div class="gallery-caption">
+                            Montaje tipo banquete con iluminación cálida para recepciones
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fotografía Real Adjunta #2 (Detalle acogedor y piscina) -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="instalaciones">
+                    <div class="gallery-card">
+                        <img src="WhatsApp Image 2026-12-03 at 6.32.59 PM (1).jpeg" 
+                             alt="Ambiente familiar, ladrillo visto, palmeras y piscina"
+                             onerror="this.src='https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=800&q=80'">
+                        <div class="gallery-caption">
+                            <span class="badge bg-warning text-dark mb-1">Foto Real</span><br>
+                            Ambiente campestre familiar, terraza abierta y piscina
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Área de Piscina y Jardín -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="montaje">
+                    <div class="gallery-card">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" 
+                             alt="Decoración floral en terraza abierta">
+                        <div class="gallery-caption">
+                            Ceremonias y cócteles de bienvenida al aire libre
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Habitación Confortable -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="hospedaje">
+                    <div class="gallery-card">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" 
+                             alt="Suite confortable para huéspedes e invitados">
+                        <div class="gallery-caption">
+                            Habitaciones climatizadas con lencería hotelera premium
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Montaje Corporativo -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="montaje">
+                    <div class="gallery-card">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80" 
+                             alt="Salón configurado para conferencia empresarial">
+                        <div class="gallery-caption">
+                            Configuración ejecutiva para talleres y convenciones
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. EL SERVICIO DE HOSPEDAJE (EL GRAN DIFERENCIADOR)
+         ========================================================================== -->
+    <section id="hospedaje" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="real-photo-showcase">
+                        <img src="WhatsApp Image 2026-12-03 at 6.32.59 PM.jpeg" 
+                             class="img-fluid w-100" 
+                             style="max-height: 540px; object-fit: cover;"
+                             alt="Vista real de nuestra posada, corredor y piscina"
+                             onerror="this.src='https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80'">
+                        <div class="real-photo-badge">
+                            <i class="bi bi-camera-fill me-1 text-warning"></i> Vista real de nuestras áreas sociales y piscina
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <span class="badge-tag">Nuestro Mayor Diferenciador</span>
+                    <h2 class="display-6 mb-3">Que la fiesta no termine en la carretera: Hospedaje hasta para 45 invitados</h2>
+                    <p class="text-muted mb-4">
+                        A diferencia de un salón convencional, aquí tus invitados disfrutan hasta el último minuto con total seguridad y despiertan rodeados de naturaleza para compartir el desayuno juntos.
+                    </p>
+
+                    <div class="lodging-feature-item">
+                        <div class="lodging-icon-circle"><i class="bi bi-house-heart"></i></div>
+                        <div>
+                            <h5 class="h6 fw-bold mb-1">Habitaciones Familiares y Suites Privadas</h5>
+                            <p class="small text-muted mb-0">Configuraciones matrimoniales, triples y múltiples con baño privado, aire acondicionado y agua caliente.</p>
+                        </div>
+                    </div>
+
+                    <div class="lodging-feature-item">
+                        <div class="lodging-icon-circle"><i class="bi bi-cup-hot"></i></div>
+                        <div>
+                            <h5 class="h6 fw-bold mb-1">Desayuno Criollo / Americano y Late Check-Out</h5>
+                            <p class="small text-muted mb-0">Extendemos la salida hasta la 1:00 PM para que todos descansen sin prisas después de la celebración.</p>
+                        </div>
+                    </div>
+
+                    <div class="lodging-feature-item">
+                        <div class="lodging-icon-circle"><i class="bi bi-water"></i></div>
+                        <div>
+                            <h5 class="h6 fw-bold mb-1">Día de Piscina y Parrilla Post-Evento</h5>
+                            <p class="small text-muted mb-0">Aprovecha nuestra área de parrillera en ladrillo y piscina al día siguiente para el "recalentado" familiar.</p>
+                        </div>
+                    </div>
+
+                    <div class="lodging-feature-item">
+                        <div class="lodging-icon-circle"><i class="bi bi-shield-check"></i></div>
+                        <div>
+                            <h5 class="h6 fw-bold mb-1">Tarifas Preferenciales para Invitados</h5>
+                            <p class="small text-muted mb-0">Los anfitriones pueden bloquear habitaciones con descuento especial o dejar que cada invitado reserve directo.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="#cotizar" class="btn btn-accent">Consultar disponibilidad Salón + Habitaciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. SERVICIOS INTEGRALES Y PAQUETES ("LLAVE EN MANO")
+         ========================================================================== -->
+    <section id="paquetes" class="section-padding bg-sand">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-tag">Soluciones Llave en Mano</span>
+                <h2 class="display-6 mb-3">Paquetes flexibles diseñados para tu tranquilidad</h2>
+                <p class="text-muted mx-auto" style="max-width: 640px;">
+                    Elige desde el alquiler exclusivo de nuestras instalaciones hasta experiencias todo incluido con banquetería, sonido y hospedaje.
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Paquete 1: Esencial -->
+                <div class="col-lg-4">
+                    <div class="package-card">
+                        <div class="text-uppercase small fw-bold text-muted mb-2">Opción 01 · Espacio Privado</div>
+                        <h3 class="h4 mb-2">Alquiler Integral de Quinta</h3>
+                        <p class="small text-muted mb-4">Ideal si ya cuentas con tus propios proveedores de catering y decoración.</p>
+                        <div class="package-price mb-1">Desde $850 <span class="fs-6 fw-normal text-muted">USD</span></div>
+                        <div class="small text-muted mb-4">Eventos hasta 100 personas (8 horas)</div>
+                        <hr>
+                        <ul class="list-unstyled my-3 flex-grow-1">
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Uso exclusivo de salón, corredor y piscina</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Área de parrillera y cocina equipada para catering</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>1 Habitación de cortesía para anfitriones (día del evento)</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Estacionamiento privado y personal de limpieza</li>
+                        </ul>
+                        <a href="#cotizar" onclick="selectPackage('Alquiler Integral')" class="btn btn-outline-dark rounded-pill w-100 mt-3">Solicitar cotización</a>
+                    </div>
+                </div>
+
+                <!-- Paquete 2: Destacado Todo Incluido -->
+                <div class="col-lg-4">
+                    <div class="package-card featured">
+                        <span class="featured-ribbon">Más Elegido</span>
+                        <div class="text-uppercase small fw-bold mb-2" style="color: var(--accent-color);">Opción 02 · Experiencia Completa</div>
+                        <h3 class="h4 mb-2">Celebración & Descanso VIP</h3>
+                        <p class="small text-muted mb-4">Nuestra solución "cero estrés" con banquetería y noche de hospedaje.</p>
+                        <div class="package-price mb-1">Desde $2,400 <span class="fs-6 fw-normal text-muted">USD</span></div>
+                        <div class="small text-muted mb-4">Base 80 invitados + 20 huéspedes alojados</div>
+                        <hr>
+                        <ul class="list-unstyled my-3 flex-grow-1">
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i><strong>Todo lo del paquete Alquiler Integral</strong></li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Banquete completo (entrada, plato fuerte y estación de bebidas)</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Mobiliario, mantelería fina, sonido e iluminación ambiental</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i><strong>Hospedaje para 20 personas con desayuno incluido</strong></li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Coordinador de evento in-house durante toda la jornada</li>
+                        </ul>
+                        <a href="#cotizar" onclick="selectPackage('Celebración & Descanso VIP')" class="btn btn-accent w-100 mt-3">Cotizar Paquete VIP</a>
+                    </div>
+                </div>
+
+                <!-- Paquete 3: Corporativo -->
+                <div class="col-lg-4">
+                    <div class="package-card">
+                        <div class="text-uppercase small fw-bold text-muted mb-2">Opción 03 · Empresas</div>
+                        <h3 class="h4 mb-2">Full Day / Retiro Corporativo</h3>
+                        <p class="small text-muted mb-4">Diseñado para jornadas estratégicas, talleres y convivencias de equipo.</p>
+                        <div class="package-price mb-1">Desde $45 <span class="fs-6 fw-normal text-muted">USD / pers.</span></div>
+                        <div class="small text-muted mb-4">Mínimo 25 participantes</div>
+                        <hr>
+                        <ul class="list-unstyled my-3 flex-grow-1">
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Montaje tipo auditorio, escuela o mesas de trabajo</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>2 Coffee breaks (AM/PM) + Almuerzo ejecutivo</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Pantalla, sonido para conferencias y Wi-Fi dedicado</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2 fw-bold"></i>Opción de añadir pernocta y cena parrilla de cierre</li>
+                        </ul>
+                        <a href="#cotizar" onclick="selectPackage('Retiro Corporativo')" class="btn btn-outline-dark rounded-pill w-100 mt-3">Cotizar para mi Empresa</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         FORMULARIO MULTI-PASO DE BAJA FRICCIÓN + LEAD MAGNET (CONVERSIÓN)
+         ========================================================================== -->
+    <section id="cotizar" class="section-padding">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <!-- Columna Izquierda: Formulario Inteligente Multi-Step -->
+                <div class="col-lg-7">
+                    <div class="quote-container">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="small text-uppercase fw-bold text-warning">Cotizador Rápido en 3 Pasos</span>
+                            <span class="small opacity-75" id="stepCounterText">Paso 1 de 3</span>
+                        </div>
+                        <div class="step-indicator">
+                            <div class="step-dot active" id="dot1"></div>
+                            <div class="step-dot" id="dot2"></div>
+                            <div class="step-dot" id="dot3"></div>
+                        </div>
+
+                        <form id="multiStepQuoteForm">
+                            <!-- PASO 1: ¿Qué celebras? -->
+                            <div class="quote-step" id="quoteStep1">
+                                <h3 class="h3 mb-2">¿Qué tipo de evento estás planeando?</h3>
+                                <p class="small opacity-75 mb-4">Selecciona una opción para personalizar tu propuesta.</p>
+                                
+                                <div class="row g-3 mb-4">
+                                    <div class="col-6">
+                                        <div class="option-tile selected" data-value="Boda / Aniversario" onclick="chooseTile(this, 'eventTypeInput')">
+                                            <i class="bi bi-hearts fs-3 d-block mb-2 text-warning"></i>
+                                            <div class="fw-semibold">Boda / Aniversario</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="option-tile" data-value="XV Años / Cumpleaños" onclick="chooseTile(this, 'eventTypeInput')">
+                                            <i class="bi bi-stars fs-3 d-block mb-2 text-warning"></i>
+                                            <div class="fw-semibold">XV Años / Fiesta</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="option-tile" data-value="Evento Corporativo" onclick="chooseTile(this, 'eventTypeInput')">
+                                            <i class="bi bi-building fs-3 d-block mb-2 text-warning"></i>
+                                            <div class="fw-semibold">Retiro Corporativo</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="option-tile" data-value="Reunión Familiar / Pasadía" onclick="chooseTile(this, 'eventTypeInput')">
+                                            <i class="bi bi-sun fs-3 d-block mb-2 text-warning"></i>
+                                            <div class="fw-semibold">Encuentro Familiar</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="hidden" id="eventTypeInput" value="Boda / Aniversario">
+                                <button type="button" class="btn btn-accent w-100 py-3" onclick="goToStep(2)">
+                                    Continuar: Invitados y Hospedaje <i class="bi bi-arrow-right ms-2"></i>
+                                </button>
+                            </div>
+
+                            <!-- PASO 2: Invitados, Fecha y Hospedaje -->
+                            <div class="quote-step d-none" id="quoteStep2">
+                                <h3 class="h3 mb-2">Detalles de capacidad y fecha</h3>
+                                <p class="small opacity-75 mb-4">No necesitas la fecha exacta aún, una estimación nos ayuda a verificar disponibilidad.</p>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label small fw-semibold">Número aproximado de invitados: <span id="guestCountDisplay" class="text-warning fw-bold fs-5">80 personas</span></label>
+                                    <input type="range" class="form-range" min="20" max="220" step="10" value="80" id="guestRange" oninput="document.getElementById('guestCountDisplay').innerText = this.value + ' personas'">
+                                </div>
+
+                                <div class="row g-3 mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label small">Fecha tentativa</label>
+                                        <input type="date" class="form-control bg-white text-dark border-0 py-2" id="eventDateInput">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label small">¿Requieren hospedaje?</label>
+                                        <select class="form-select bg-white text-dark border-0 py-2" id="lodgingNeedInput">
+                                            <option value="Sí, para varios invitados (15-45 pers.)">Sí, para varios invitados (15-45 pers.)</option>
+                                            <option value="Solo habitación para los anfitriones">Solo habitación para anfitriones</option>
+                                            <option value="Aún por definir">Aún por definir</option>
+                                            <option value="No requerimos hospedaje">No requerimos hospedaje</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn btn-outline-light rounded-pill px-4" onclick="goToStep(1)">Atrás</button>
+                                    <button type="button" class="btn btn-accent flex-grow-1 py-3" onclick="goToStep(3)">
+                                        Último Paso: Recibir Cotización <i class="bi bi-arrow-right ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- PASO 3: Datos de Contacto y Envío directo a WhatsApp -->
+                            <div class="quote-step d-none" id="quoteStep3">
+                                <h3 class="h3 mb-2">¿A dónde enviamos tu propuesta?</h3>
+                                <p class="small opacity-75 mb-4">Te responderemos en menos de 15 minutos con disponibilidad y tarifas detalladas.</p>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label small">Tu Nombre y Apellido *</label>
+                                    <input type="text" class="form-control bg-white text-dark border-0 py-2" id="clientNameInput" placeholder="Ej. Camila Rodríguez" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label class="form-label small">Tu número de WhatsApp *</label>
+                                    <input type="tel" class="form-control bg-white text-dark border-0 py-2" id="clientPhoneInput" placeholder="Ej. +58 414 1234567" required>
+                                </div>
+
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn btn-outline-light rounded-pill px-4" onclick="goToStep(2)">Atrás</button>
+                                    <button type="submit" class="btn btn-accent flex-grow-1 py-3">
+                                        <i class="bi bi-whatsapp me-2"></i>Recibir Cotización por WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Lead Magnet (Descargable de Alto Valor) -->
+                <div class="col-lg-5">
+                    <div class="lead-magnet-box">
+                        <span class="badge bg-dark text-white mb-3 px-3 py-2 rounded-pill">
+                            <i class="bi bi-file-earmark-pdf text-warning me-1"></i> Dossier Gratuito 2026
+                        </span>
+                        <h3 class="h3 mb-3">¿Aún estás explorando opciones y presupuestos?</h3>
+                        <p class="text-muted mb-4">
+                            Descarga nuestro <strong>Catálogo de Eventos & Tarifas de Hospedaje 2026</strong>. Incluye planos de montaje, opciones de menús criollos e internacionales y precios referenciales.
+                        </p>
+                        <form id="leadMagnetForm">
+                            <div class="mb-3">
+                                <input type="text" class="form-control py-2 border-0" id="magnetName" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control py-2 border-0" id="magnetContact" placeholder="Tu WhatsApp o Correo electrónico" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100">
+                                <i class="bi bi-download me-2"></i>Descargar Brochure PDF Ahora
+                            </button>
+                        </form>
+                        <div id="magnetFeedback" class="alert alert-success mt-3 d-none small mb-0">
+                            <i class="bi bi-check-circle-fill me-1"></i> ¡Listo! Tu Dossier 2026 se ha generado y enviado. También puedes abrirlo <a href="#" onclick="showNotification('Descargando Dossier_Quinta_El_Mirador_2026.pdf...'); return false;" class="fw-bold">haciendo clic aquí</a>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. PRUEBA SOCIAL (TESTIMONIOS REALES Y CASOS DE ÉXITO)
+         ========================================================================== -->
+    <section class="section-padding bg-sand">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-tag">Experiencias Reales</span>
+                <h2 class="display-6 mb-2">Historias que ya se celebraron en nuestra casa</h2>
+                <p class="text-muted">Calificación promedio de <strong>4.9 / 5 estrellas</strong> por familias y empresas.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic text-muted mb-4">
+                            "Tener el salón, la piscina y las habitaciones en el mismo lugar salvó nuestra boda. Vinieron 35 familiares de otra ciudad y nadie tuvo que manejar de noche. El domingo desayunamos todos juntos."
+                        </p>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-dark text-white d-flex align-items-center justify-content-center fw-bold" style="width: 44px; height: 44px;">VM</div>
+                            <div>
+                                <div class="fw-bold">Valeria & Marcos</div>
+                                <div class="small text-muted">Boda Civil y Recepción · 110 invitados</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic text-muted mb-4">
+                            "Realizamos nuestra convención anual de ventas por 2 días. La atención fue impecable, el café siempre fresco y la parrilla nocturna junto a la piscina integró muchísimo al equipo."
+                        </p>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-dark text-white d-flex align-items-center justify-content-center fw-bold" style="width: 44px; height: 44px;">AG</div>
+                            <div>
+                                <div class="fw-bold">Ing. Alejandro Gómez</div>
+                                <div class="small text-muted">Gerente Comercial · Retiro Corporativo</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic text-muted mb-4">
+                            "Un lugar súper acogedor con vibra de hogar. Celebramos los 50 años de mi papá y todo salió perfecto, desde la decoración en el corredor hasta la limpieza de las habitaciones."
+                        </p>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-dark text-white d-flex align-items-center justify-content-center fw-bold" style="width: 44px; height: 44px;">CP</div>
+                            <div>
+                                <div class="fw-bold">Carolina Pérez</div>
+                                <div class="small text-muted">Aniversario Familiar · 75 invitados</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. PREGUNTAS FRECUENTES (FAQ) Y UBICACIÓN
+         ========================================================================== -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Preguntas Frecuentes -->
+                <div class="col-lg-7">
+                    <span class="badge-tag">Resolvemos tus dudas</span>
+                    <h2 class="display-6 mb-4">Preguntas Frecuentes</h2>
+
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    ¿Hasta qué hora puede sonar la música en los eventos?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Para eventos privados con hospedaje reservado, la música en el área techada puede extenderse hasta las <strong>3:00 AM</strong> manteniendo niveles moderados después de la medianoche para respetar el entorno natural.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    ¿Puedo llevar mis propios proveedores (decorador, DJ, catering)?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    ¡Sí! Puedes contratar nuestros paquetes "Llave en Mano" o traer tus proveedores externos de confianza sin recargos ocultos. Solo solicitamos coordinar los horarios de montaje con 48 horas de antelación.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    ¿Cómo reservan los invitados que desean quedarse a dormir?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Al confirmar tu evento, te entregamos un <strong>código de evento</strong>. Tus invitados pueden escribirnos directamente o usar el botón superior de esta página para reservar su habitación con tarifa preferencial.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    ¿Son Pet-Friendly y cuáles son las formas de pago?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Aceptamos mascotas pequeñas en ceremonias al aire libre previa notificación. Puedes apartar tu fecha con el <strong>30% de abono</strong> y cancelar el resto en cuotas cómodas hasta 10 días antes del evento (transferencias, Zelle, efectivo y pago móvil).
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ubicación y Traslados -->
+                <div class="col-lg-5">
+                    <div class="bg-sand p-4 rounded-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="badge-tag">Fácil Acceso</span>
+                            <h3 class="h4 mb-3">Ubicación Estratégica y Segura</h3>
+                            <p class="small text-muted mb-3">
+                                <i class="bi bi-geo-alt-fill text-danger me-1"></i> Sector Campestre El Mirador, vía principal pavimentada con fácil acceso para vehículos particulares y transporte ejecutivo.
+                            </p>
+                            <ul class="list-unstyled small mb-4">
+                                <li class="mb-2"><i class="bi bi-clock me-2 text-success"></i><strong>15 min</strong> desde el centro de la ciudad</li>
+                                <li class="mb-2"><i class="bi bi-airplane me-2 text-success"></i><strong>35 min</strong> desde el aeropuerto nacional</li>
+                                <li class="mb-2"><i class="bi bi-shield-lock me-2 text-success"></i>Portón cerrado y vigilancia privada las 24h</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Mapa interactivo embebido -->
+                        <div class="rounded-3 overflow-hidden border" style="height: 230px;">
+                            <iframe 
+                                title="Ubicación Quinta y Posada El Mirador"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=-72.2500%2C7.7500%2C-72.1900%2C7.7900&amp;layer=mapnik" 
+                                style="width: 100%; height: 100%; border: 0;" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="background-color: var(--primary-color); color: rgba(255,255,255,0.85);" class="py-5">
+        <div class="container">
+            <div class="row g-4 justify-content-between align-items-center">
+                <div class="col-md-5">
+                    <h4 class="text-white mb-2">Quinta & Posada El Mirador</h4>
+                    <p class="small opacity-75 mb-0">
+                        "En esta casa amamos, somos reales, nos divertimos, abrazamos y somos una familia." Tu espacio integral para celebrar y descansar.
+                    </p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <div class="mb-2">
+                        <a href="tel:+584247219308" class="text-white text-decoration-none fw-semibold">
+                            <i class="bi bi-whatsapp text-success me-1"></i> +58 424-7219308
+                        </a>
+                    </div>
+                    <div class="small opacity-75">© 2026 Quinta & Posada El Mirador. Todos los derechos reservados.</div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+         GLOBO CHAT FLOTANTE DE WHATSAPP (+584247219308)
+         ========================================================================== -->
+    <div class="whatsapp-widget">
+        <!-- Ventana de Chat Interactiva -->
+        <div class="whatsapp-chat-box" id="waChatBox">
+            <div class="whatsapp-header">
+                <div class="d-flex align-items-center gap-2">
+                    <div class="rounded-circle bg-white text-dark d-flex align-items-center justify-content-center fw-bold" style="width: 38px; height: 38px;">
+                        <i class="bi bi-tree-fill text-success"></i>
+                    </div>
+                    <div>
+                        <div class="fw-bold small">Asesoría de Eventos</div>
+                        <div style="font-size: 0.72rem; opacity: 0.85;">En línea · Responde en &lt; 15 min</div>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white btn-sm" onclick="toggleWhatsAppChat()"></button>
+            </div>
+            <div class="whatsapp-body">
+                <div class="whatsapp-bubble-msg">
+                    ¡Hola! 👋 Bienvenido a <strong>Quinta & Posada El Mirador</strong>. ¿Deseas cotizar un evento o consultar disponibilidad de habitaciones?
+                </div>
+                <div class="d-grid gap-2">
+                    <button type="button" class="btn btn-sm btn-outline-success bg-white text-start" onclick="sendQuickWhatsApp('Hola, me gustaría cotizar un evento social (Boda/Fiesta) y consultar disponibilidad de hospedaje.')">
+                        💍 Cotizar Boda / Evento Social
+                    </button>
+                    <button type="button" class="btn btn-sm btn-outline-success bg-white text-start" onclick="sendQuickWhatsApp('Hola, busco información para un retiro o evento corporativo con hospedaje.')">
+                        💼 Cotizar Evento Corporativo
+                    </button>
+                    <button type="button" class="btn btn-sm btn-outline-success bg-white text-start" onclick="sendQuickWhatsApp('Hola, asisto a un evento en la quinta y quiero reservar una habitación.')">
+                        🛏️ Reservar Habitación (Invitado)
+                    </button>
+                </div>
+                <div class="input-group input-group-sm mt-3">
+                    <input type="text" id="waCustomMsg" class="form-control border-0" placeholder="Escribe tu consulta aquí...">
+                    <button class="btn btn-success" type="button" onclick="sendCustomWhatsApp()">
+                        <i class="bi bi-send-fill"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botón Globo Flotante -->
+        <button class="whatsapp-float-btn" onclick="toggleWhatsAppChat()" aria-label="Chatear por WhatsApp">
+            <span class="whatsapp-online-dot"></span>
+            <i class="bi bi-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- ==========================================================================
+         MODAL #1: FLUJO SEPARADO PARA INVITADOS QUE RESERVAN HABITACIÓN
+         ========================================================================== -->
+    <div class="modal fade" id="guestBookingModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title font-serif fw-bold">Reserva de Habitación para Invitados</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">Si ya estás invitado a una boda o evento en nuestra quinta, asegura tu descanso con tarifa preferencial.</p>
+                    <form id="guestRoomForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Nombre del Evento / Anfitriones</label>
+                            <input type="text" class="form-control" id="guestEventName" placeholder="Ej. Boda Valeria y Marcos" required>
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <label class="form-label small fw-semibold">Fecha Check-In</label>
+                                <input type="date" class="form-control" id="guestCheckIn" required>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label small fw-semibold">Tipo de Habitación</label>
+                                <select class="form-select" id="guestRoomType">
+                                    <option value="Matrimonial (2 pers.)">Matrimonial (2 pers.)</option>
+                                    <option value="Doble / Twin (2 pers.)">Doble / Twin (2 pers.)</option>
+                                    <option value="Familiar (4 pers.)">Familiar (4 pers.)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Tu Nombre Completo</label>
+                            <input type="text" class="form-control" id="guestFullName" placeholder="Ej. Juan Pérez" required>
+                        </div>
+                        <button type="submit" class="btn btn-accent w-100">
+                            <i class="bi bi-whatsapp me-2"></i>Confirmar Disponibilidad por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         MODAL #2: TOUR VIRTUAL 360° INTERACTIVO
+         ========================================================================== -->
+    <div class="modal fade" id="tour360Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 overflow-hidden">
+                <div class="modal-header bg-dark text-white border-0">
+                    <h5 class="modal-title font-serif"><i class="bi bi-compass me-2 text-warning"></i>Vista Panorámica de Nuestros Espacios</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0 position-relative bg-dark text-white text-center">
+                    <img src="WhatsApp Image 2026-12-03 at 6.32.59 PM.jpeg" 
+                         class="img-fluid w-100" 
+                         style="max-height: 460px; object-fit: cover;"
+                         alt="Vista Panorámica Quinta El Mirador"
+                         onerror="this.src='https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80'">
+                    <div class="p-4">
+                        <p class="mb-3 small opacity-75">¿Quieres conocer cada rincón en persona o por videollamada guiada? Agenda tu visita esta semana y recibe una <strong>degustación de cortesía</strong>.</p>
+                        <button class="btn btn-accent btn-sm px-4" data-bs-dismiss="modal" onclick="sendQuickWhatsApp('Hola, me gustaría agendar una visita guiada para conocer la quinta y las habitaciones.')">
+                            Agendar Visita Guiada
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenedor para Notificaciones Toast (Reemplaza cualquier alert()) -->
+    <div class="position-fixed bottom-0 start-0 p-3" style="z-index: 1060">
+        <div id="liveToast" class="toast align-items-center text-bg-dark border-0 rounded-3" role="alert">
+            <div class="d-flex">
+                <div class="toast-body" id="toastMessage">Mensaje</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Número oficial configurado para WhatsApp
+        const WHATSAPP_NUMBER = "584247219308";
+
+        // Función helper para mostrar notificaciones elegantes sin usar alert()
+        function showNotification(msg) {
+            const toastEl = document.getElementById('liveToast');
+            document.getElementById('toastMessage').innerText = msg;
+            const toast = new bootstrap.Toast(toastEl);
+            toast.show();
+        }
+
+        // ==========================================================================
+        // 1. LÓGICA DEL GLOBO CHAT DE WHATSAPP
+        // ==========================================================================
+        function toggleWhatsAppChat() {
+            const chatBox = document.getElementById('waChatBox');
+            if (chatBox.style.display === 'block') {
+                chatBox.style.display = 'none';
+            } else {
+                chatBox.style.display = 'block';
+            }
+        }
+
+        function openWhatsAppWithText(message) {
+            const encodedText = encodeURIComponent(message);
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedText}`;
+            window.open(url, '_blank');
+        }
+
+        function sendQuickWhatsApp(presetMessage) {
+            openWhatsAppWithText(presetMessage);
+        }
+
+        function sendCustomWhatsApp() {
+            const input = document.getElementById('waCustomMsg');
+            const text = input.value.trim();
+            if (!text) {
+                showNotification("Por favor escribe un mensaje antes de enviar.");
+                return;
+            }
+            openWhatsAppWithText(text);
+            input.value = "";
+        }
+
+        // Permitir enviar con Enter en el chat de WhatsApp
+        document.getElementById('waCustomMsg').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                sendCustomWhatsApp();
+            }
+        });
+
+        // ==========================================================================
+        // 2. FILTRO DE GALERÍA INTERACTIVA
+        // ==========================================================================
+        function filterGallery(category, btnElement) {
+            document.querySelectorAll('.gallery-filter-btn').forEach(btn => btn.classList.remove('active'));
+            btnElement.classList.add('active');
+
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.classList.remove('d-none');
+                } else {
+                    item.classList.add('d-none');
+                }
+            });
+        }
+
+        // ==========================================================================
+        // 3. FORMULARIO MULTI-PASO (CONVERSIÓN INTELIGENTE)
+        // ==========================================================================
+        function chooseTile(tileElement, hiddenInputId) {
+            const parentRow = tileElement.closest('.row');
+            parentRow.querySelectorAll('.option-tile').forEach(t => t.classList.remove('selected'));
+            tileElement.classList.add('selected');
+            document.getElementById(hiddenInputId).value = tileElement.getAttribute('data-value');
+        }
+
+        function selectEventType(typeLabel) {
+            document.getElementById('eventTypeInput').value = typeLabel;
+            goToStep(2);
+        }
+
+        function selectPackage(packageName) {
+            showNotification(`Paquete seleccionado: ${packageName}. Completa los datos para enviarte la cotización.`);
+        }
+
+        function goToStep(stepNumber) {
+            document.querySelectorAll('.quote-step').forEach(step => step.classList.add('d-none'));
+            document.getElementById(`quoteStep${stepNumber}`).classList.remove('d-none');
+
+            // Actualizar indicadores visuales
+            document.getElementById('stepCounterText').innerText = `Paso ${stepNumber} de 3`;
+            for (let i = 1; i <= 3; i++) {
+                const dot = document.getElementById(`dot${i}`);
+                if (i <= stepNumber) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            }
+        }
+
+        // Envío del formulario multi-paso hacia WhatsApp con mensaje estructurado
+        document.getElementById('multiStepQuoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const eventType = document.getElementById('eventTypeInput').value;
+            const guests = document.getElementById('guestRange').value;
+            const date = document.getElementById('eventDateInput').value || "Por definir";
+            const lodging = document.getElementById('lodgingNeedInput').value;
+            const name = document.getElementById('clientNameInput').value.trim();
+            const phone = document.getElementById('clientPhoneInput').value.trim();
+
+            if (!name || !phone) {
+                showNotification("Por favor ingresa tu nombre y número de WhatsApp.");
+                return;
+            }
+
+            const summaryMsg = `Hola, soy *${name}* (${phone}). Me gustaría cotizar un evento:\n` +
+                               `• *Tipo de evento:* ${eventType}\n` +
+                               `• *Invitados aprox.:* ${guests} personas\n` +
+                               `• *Fecha tentativa:* ${date}\n` +
+                               `• *Hospedaje:* ${lodging}`;
+
+            showNotification("Redirigiendo a WhatsApp con tu cotización personalizada...");
+            setTimeout(() => {
+                openWhatsAppWithText(summaryMsg);
+            }, 600);
+        });
+
+        // ==========================================================================
+        // 4. LEAD MAGNET (DESCARGA DE DOSSIER PDF)
+        // ==========================================================================
+        document.getElementById('leadMagnetForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('magnetName').value.trim();
+            if (!name) return;
+
+            document.getElementById('magnetFeedback').classList.remove('d-none');
+            showNotification(`¡Gracias ${name}! Tu Dossier 2026 está listo.`);
+            this.reset();
+        });
+
+        // ==========================================================================
+        // 5. RESERVA DE HABITACIÓN PARA INVITADOS (MODAL SEPARADO)
+        // ==========================================================================
+        document.getElementById('guestRoomForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const eventName = document.getElementById('guestEventName').value.trim();
+            const checkIn = document.getElementById('guestCheckIn').value;
+            const roomType = document.getElementById('guestRoomType').value;
+            const guestName = document.getElementById('guestFullName').value.trim();
+
+            const guestMsg = `Hola, soy *${guestName}*. Asistiré al evento *"${eventName}"* y deseo reservar hospedaje:\n` +
+                             `• *Check-in:* ${checkIn}\n` +
+                             `• *Habitación:* ${roomType}`;
+
+            openWhatsAppWithText(guestMsg);
+        });
+    </script>
+</body>
+</html>
